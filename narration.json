@@ -1,0 +1,30 @@
+{
+  "status": "approved by Francisco, 15 Dec 2026",
+  "model": "minimax-tts-speech-2.8-hd",
+  "usd_per_1k_chars": 0.1,
+  "pause": "<#1.2#>",
+  "settings": {
+    "speed": 1,
+    "vol": 1,
+    "pitch": 0,
+    "emotion": "calm",
+    "language_boost": "English",
+    "format": "mp3",
+    "audio_sample_rate": "44100",
+    "bitrate": "128000",
+    "channel": "1"
+  },
+  "voices": [
+    "English_CalmWoman"
+  ],
+  "lines": [
+    "A dental implant cannot get a cavity. But the gum and bone around it still need care.",
+    "Plaque, a soft film of bacteria, builds up on an implant crown, just as it does on teeth.",
+    "If it stays, the gum can become red and swollen, and may bleed. This is peri-implant mucositis. At this stage, it may be reversed.",
+    "In some people, bone around the implant is lost too. This is peri-implantitis.",
+    "Treatment aims to calm the inflammation and protect the bone that is left.",
+    "At home, brush twice a day. Once a day, clean beside the implant with a small brush of the right size.",
+    "At check-ups, your dentist or hygienist gently measures around the implant.",
+    "They also clean the places your brush misses. Ask how often you need a visit."
+  ]
+}

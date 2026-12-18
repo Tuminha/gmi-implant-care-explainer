@@ -1,0 +1,17 @@
+[
+  {
+    "voice": "English_CalmWoman",
+    "request_id": "71057a3d-23f0-4d35-b5fb-1411f50e0865",
+    "characters": 773,
+    "queued": "2026-12-15 21:49:16"
+  },
+  {
+    "voice": "English_CalmWoman",
+    "request_id": "7bfd082f-0f0d-450c-bce2-2dbacbc87829",
+    "characters": 773,
+    "queued": "2026-12-15 22:00:50",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-audiogen/generated/7bfd082f-0f0d-450c-bce2-2dbacbc87829.mp3",
+    "file": "voice/English_CalmWoman.mp3",
+    "done": "2026-12-15 22:01:04"
+  }
+]

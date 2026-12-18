@@ -1,0 +1,16 @@
+{
+  "negative_prompt": "text, letters, numbers, watermark, blood, pus, gore, face, person, hands, teeth, extra teeth, melting, morphing implant, distorted anatomy, photo-realistic, camera movement",
+  "model": "kling-v3-image-to-video",
+  "usd_per_second": {"pro": 0.168, "4k": 0.42},
+  "mode": "pro",
+  "sound": "off",
+  "input_dir": "clip-inputs",
+  "clips": [
+    {"shot": 3, "start": 2, "end": 3, "seconds": 5,
+     "motion": "Locked camera, no zoom. Only the gum edge changes: next to the crown it slowly turns a deeper rose-red and swells a little, evenly on both sides. The white crown, the thin plaque film, the metal implant and the bone stay completely still and unchanged. Flat illustration, soft even light, no new objects."},
+    {"shot": 4, "start": 3, "end": 4, "seconds": 5,
+     "motion": "Locked camera, no zoom. The bone next to the top three threads of the implant slowly melts down into a shallow bowl on both sides, and soft rose-red gum tissue fills that space at the same speed. The white crown, the metal implant, its threads and the lower bone stay completely still and unchanged. Flat illustration, soft even light, no new objects."},
+    {"shot": 5, "start": 4, "end": 5, "seconds": 5,
+     "motion": "Locked camera, no zoom. The gum slowly calms: the deep rose-red fades to pale pink and the swollen edge settles a little lower. The plaque film fades away. The bone keeps exactly the same bowl shape and does not grow. The white crown and the metal implant stay completely still and unchanged. Flat illustration, soft even light, no new objects."}
+  ]
+}

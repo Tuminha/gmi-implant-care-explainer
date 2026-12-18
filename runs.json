@@ -1,0 +1,90 @@
+[
+  {
+    "frame": 1,
+    "stage": "Healthy implant",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "362d79e6-fcc4-40b9-ba76-1792e243e1b9",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_362d79e6-fcc4-40b9-ba76-1792e243e1b9_d2663df8-693b-448a-9535-6963d7d2b89e.png",
+    "file": "stills/frame-01.png",
+    "ref": "series",
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same background, same colours, same drawing style, and the same white crown in the same place. Change only this: Replace the natural root with a dental implant. Remove the whole ivory root and the thin ligament line completely; nothing of the root remains. Under the crown there is now a short, smooth titanium connector (abutment) with a slightly concave, narrow waist, and under it one straight, slightly tapered titanium screw implant with a rounded tip and about ten evenly spaced threads. The implant is upright, centred under the crown and a little narrower than the crown. It is drawn whole, not cut open. The bone touches the implant directly along its full length, with no gap and no line between them. The top edge of the bone is level on both sides and sits slightly above the top of the implant, so every thread is covered by bone. The bone continues below the implant tip. Soft pink healthy gum covers the bone, rises to the lower edge of the crown and hugs the smooth connector on both sides, with only a very shallow groove beside the crown. Calm, tidy, healthy.",
+    "time": "2026-12-15 21:28:02"
+  },
+  {
+    "frame": 6,
+    "stage": "Cleaning at home",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "edad2af3-6be3-4c37-9a04-ca5b354bc5d9",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_edad2af3-6be3-4c37-9a04-ca5b354bc5d9_adb7c3cf-bac9-4dcd-80e1-66314e6736b6.png",
+    "file": "stills/frame-06.png",
+    "ref": 1,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: Add one small interdental brush: a thin straight wire with short, soft white bristles, narrower at the front, and a short plain pale blue handle on the left side. The brush lies horizontally from left to right, in front of the narrow neck of the crown, just above the gum edge, as if it passes through the space next to the crown on the side nearest to the viewer. The bristles gently touch the neck of the crown. The brush does not enter the gum, does not press it down and does not pass through the crown. Gum and bone stay healthy and unchanged.",
+    "time": "2026-12-15 21:28:48"
+  },
+  {
+    "frame": 2,
+    "stage": "Plaque",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "092a506c-8688-4916-b050-7ac5a132e7d6",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_092a506c-8688-4916-b050-7ac5a132e7d6_7396ff66-9714-43fb-831d-f9509e02ccb8.png",
+    "file": "stills/frame-02.png",
+    "ref": 1,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: Add a thin, soft, yellow-white film of plaque on the lowest part of the crown, exactly where the crown meets the gum, on both sides. The film is thin and lies flat on the crown. The gum is still pale pink, firm and the same shape. The bone is unchanged and covers every thread.",
+    "time": "2026-12-15 21:28:51"
+  },
+  {
+    "frame": 3,
+    "stage": "Peri-implant mucositis",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "4e27cbc9-5b03-42b4-ab7d-27195199d3af",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_4e27cbc9-5b03-42b4-ab7d-27195199d3af_4f38e2a6-45e4-4bbb-b6ba-50a5741eb24c.png",
+    "file": "stills/frame-03.png",
+    "ref": 2,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: Only the gum changes. The gum edge on both sides is puffy, rounded and a deeper rose-red, strongest next to the crown and fading to pale pink further down. The thin plaque film stays at the gumline. The bone does not change at all: same height on both sides, slightly above the top of the implant, still touching the implant and covering every thread. No thread is visible outside the bone.",
+    "time": "2026-12-15 21:29:31"
+  },
+  {
+    "frame": 8,
+    "stage": "Professional cleaning",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "4b27299c-1add-4d22-b5fe-37e734395d0b",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_4b27299c-1add-4d22-b5fe-37e734395d0b_5acf64e6-5373-4534-aa18-cf1b8db73343.png",
+    "file": "stills/frame-08.png",
+    "ref": 2,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: Add one slim metal dental cleaning instrument (curette) coming from the upper right, with a thin shank and a small, smooth, rounded, curved tip. The tip rests on the lowest part of the crown at the right gum edge, where the plaque is. The right side of the crown is already clean and smooth; the left side still has its thin plaque film. The tip does not enter the gum and does not touch the bone or the threads. The instrument leaves the picture at the upper right edge. Gum pale pink, bone unchanged.",
+    "time": "2026-12-15 21:29:41"
+  },
+  {
+    "frame": 4,
+    "stage": "Peri-implantitis",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "6cb679cc-88ca-42b8-ad18-5864c56185b1",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_6cb679cc-88ca-42b8-ad18-5864c56185b1_a2b18a7c-91bd-4961-8d93-dc84441b33e0.png",
+    "file": "stills/frame-04.png",
+    "ref": 3,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: The bone right next to the implant is now lost around its upper third, on both sides, in a shallow bowl shape: lowest where it meets the implant, rising outwards to the old bone height. The top three threads are no longer in bone; the other threads are still firmly in bone. The space of the bowl is filled with soft rose-red inflamed gum tissue, not empty and not black. The gum edge stays puffy and rose-red and keeps the same height. The thin plaque film stays. The bone loss stops at the third thread and never reaches the middle or the tip of the implant.",
+    "time": "2026-12-15 21:30:24"
+  },
+  {
+    "frame": 6,
+    "stage": "Cleaning at home",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "83b03c94-ca5b-431e-99b1-edc88a649830",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_83b03c94-ca5b-431e-99b1-edc88a649830_7e7e2ebc-3412-45b8-abd7-39c7032be989.png",
+    "file": "stills/frame-06.png",
+    "ref": 1,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: Add one small interdental brush in the foreground, closer to the viewer than the crown: a straight twisted wire with short, soft white bristles, and a short plain pale blue handle on the left side. The brush lies horizontally and passes completely across the front of the lowest part of the crown, just above the gum edge. The bristles cover the whole width of the crown, and the thin wire tip with its last bristles comes out on the right side of the crown, clearly visible against the background. The brush lies in front of the crown: its tip does not end on the crown and does not poke into it. The bristles touch the crown near the gum edge but do not enter the gum or press it down. Gum and bone stay healthy and unchanged.",
+    "time": "2026-12-15 21:31:12"
+  },
+  {
+    "frame": 5,
+    "stage": "After treatment",
+    "model": "gpt-image-2.5-sunburst-edit",
+    "request_id": "c10952e6-814a-49cc-b42c-535cf894d809",
+    "url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/347cfa6c-9530-42b9-8e38-adfd5f0042b8/627ff188-9297-4234-acac-d42e5947b90c/gmi-videogen/generated/google_ai_studio_c10952e6-814a-49cc-b42c-535cf894d809_d432832e-ff5e-40c7-a054-158a0fa9894c.png",
+    "file": "stills/frame-05.png",
+    "ref": 4,
+    "prompt": "Educational dental illustration in a clean, flat vector textbook style with soft shading. Side cross-section through the lower jaw at one single dental implant that carries one crown. Plain pale blue-grey background. Limited palette: soft pink, ivory, warm beige, pale blue, satin silver-grey. No text, no letters, no numbers, no labels, no arrows, no people, no face, no hands, no blood, no pus. Not a photograph. Wide 16:9 frame. Use the reference image. Keep the same view, same framing, same scale, same colours and same style. The crown, the abutment, the implant and every thread keep exactly the same position, size and shape. Change only this: The gum is calm again: pale pink, firm, no swelling. Its edge now sits a little lower, so a short band of the smooth titanium connector is visible between the crown and the gum. All plaque is gone. The bone does not grow back: the bowl-shaped bone loss around the top three threads stays exactly the same shape and depth, now filled with calm pale pink tissue.",
+    "time": "2026-12-15 21:31:13"
+  }
+]

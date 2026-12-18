@@ -1,0 +1,41 @@
+[
+ {
+  "shot": 4,
+  "model": "kling-v3-image-to-video",
+  "mode": "4k",
+  "seconds": 5,
+  "start": 3,
+  "end": 4,
+  "request_id": "29888fd8-3fbb-433a-9dbd-b5c20378c8cb",
+  "motion": "Locked camera, no zoom. The bone next to the top three threads of the implant slowly melts down into a shallow bowl on both sides, and soft rose-red gum tissue fills that space at the same speed. The white crown, the metal implant, its threads and the lower bone stay completely still and unchanged. Flat illustration, soft even light, no new objects.",
+  "queued": "2026-12-15 21:46:52",
+  "file": "clips/kling/shot-4.mp4",
+  "done": "2026-12-15 21:47:45"
+ },
+ {
+  "shot": 3,
+  "model": "kling-v3-image-to-video",
+  "mode": "pro",
+  "seconds": 5,
+  "start": 2,
+  "end": 3,
+  "request_id": "6ac7fe6f-1fe1-4158-a28d-b320acd41347",
+  "motion": "Locked camera, no zoom. Only the gum edge changes: next to the crown it slowly turns a deeper rose-red and swells a little, evenly on both sides. The white crown, the thin plaque film, the metal implant and the bone stay completely still and unchanged. Flat illustration, soft even light, no new objects.",
+  "queued": "2026-12-15 21:48:13",
+  "file": "clips/kling/shot-3.mp4",
+  "done": "2026-12-15 21:49:14"
+ },
+ {
+  "shot": 5,
+  "model": "kling-v3-image-to-video",
+  "mode": "pro",
+  "seconds": 5,
+  "start": 4,
+  "end": 5,
+  "request_id": "38410689-71b8-402c-8b2d-91e7d1c8bd54",
+  "motion": "Locked camera, no zoom. The gum slowly calms: the deep rose-red fades to pale pink and the swollen edge settles a little lower. The plaque film fades away. The bone keeps exactly the same bowl shape and does not grow. The white crown and the metal implant stay completely still and unchanged. Flat illustration, soft even light, no new objects.",
+  "queued": "2026-12-15 21:48:14",
+  "file": "clips/kling/shot-5.mp4",
+  "done": "2026-12-15 21:49:07"
+ }
+]
